@@ -756,7 +756,7 @@
   footer {
     background: var(--negro);
     color: rgba(255,255,255,0.5);
-    padding: 2.5rem 5%;
+    padding: 2.5rem max(5%, 104px) 2.5rem 5%; /* keeps the WhatsApp button clear of the links */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -853,7 +853,7 @@
 
     .form-row { grid-template-columns: 1fr; }
 
-    footer { flex-direction: column; text-align: center; }
+    footer { flex-direction: column; text-align: center; padding: 2.5rem 5% 100px; }
   }
 
   /* Mobile nav toggle */
