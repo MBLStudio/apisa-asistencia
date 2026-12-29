@@ -1141,10 +1141,16 @@
     "latitude": 42.0108,
     "longitude": -4.5284
   },
-  "areaServed": {
-    "@type": "City",
-    "name": "Palencia"
-  },
+  "logo": "https://www.apisaasistencia.es/images/logo-apisa.png",
+  "areaServed": [
+    {"@type": "Place", "name": "Palencia"},
+    {"@type": "Place", "name": "Venta de Baños, Palencia"},
+    {"@type": "Place", "name": "Calabazanos, Palencia"},
+    {"@type": "Place", "name": "Villamuriel de Cerrato, Palencia"},
+    {"@type": "Place", "name": "Magaz de Pisuerga, Palencia"},
+    {"@type": "Place", "name": "Villalobón, Palencia"},
+    {"@type": "Place", "name": "Grijota, Palencia"}
+  ],
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -1572,7 +1578,7 @@
   <a href="#inicio" class="footer-logo" aria-label="Apisa Asistencia, volver arriba">
     <img src="images/logo-apisa-blanco.svg" alt="Apisa Palencia" width="136" height="40" loading="lazy">
   </a>
-  <p>© 2025 Apisa Asistencia · CIF: B-34277749 · Palencia · Web y <a href="https://mblcorporacion.es/control-jornada/" style="color:inherit">control de jornada</a>: <a href="https://mblcorporacion.es/" style="color:inherit">MBL Studio</a></p>
+  <p>© <span id="anio">2026</span> Apisa Asistencia · CIF: B-34277749 · Palencia · Web y <a href="https://mblcorporacion.es/control-jornada/" style="color:inherit">control de jornada</a>: <a href="https://mblcorporacion.es/" style="color:inherit">MBL Studio</a></p>
   <ul class="footer-links">
     <li><a href="#" onclick="document.getElementById('modal-legal').style.display='flex';return false;">Aviso legal</a></li>
     <li><a href="#" onclick="document.getElementById('modal-privacidad').style.display='flex';return false;">Política de privacidad</a></li>
@@ -1840,5 +1846,6 @@
   </div>
 </div>
 
+<script>document.getElementById("anio").textContent=new Date().getFullYear();</script>
 </body>
 </html>
