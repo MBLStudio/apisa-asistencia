@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/favicon.ico", "destination": "/favicon-v2.png" }
+    { "source": "/favicon.ico", "destination": "/favicon-v3.png" }
   ],
   "redirects": [
     { "source": "/", "has": [{ "type": "host", "value": "apisaasistencia.es" }], "destination": "https://www.apisaasistencia.es/", "permanent": true },
